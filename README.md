@@ -58,10 +58,7 @@ The cohort engine flows directly into a fully integrated Income Statement, Balan
 <img width="1920" height="887" alt="image" src="https://github.com/user-attachments/assets/21da7eea-c59f-4a4d-876a-08a9aef31c67" />
 
 ###### 📥 How to Run the Model
-Download the .xlsm file from this repository.
-
-Ensure macros are enabled in Excel to allow the Forecast Engine to run.
-
-Adjust the blue inputs on the Assumptions tab and click Run Forecast to calculate the new cohort matrices.
-
-Click Enable Audit Mode to explore formulas, hidden tabs, and protected cells.
+1. **Download the File:** Click on `SaaS_Forecast_Model.xlsm` in the file list above, then click the **Download icon** (or the **View raw** button) to save it to your computer.
+2. **Enable Macros:** Open the file in desktop Excel and click "Enable Content" or "Enable Macros" when prompted so the VBA engine can run.
+3. **Test the Engine:** Adjust the blue inputs on the `Assumptions` tab and click **Run Forecast** to watch the cohort matrices rebuild dynamically.
+4. **Toggle Audit Mode** Click Enable Audit Mode to explore formulas, hidden tabs, and protected cells.
